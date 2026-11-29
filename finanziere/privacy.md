@@ -2,7 +2,7 @@
 
 Effective date: 29 November 2026
 
-Finanziere ("the app", package `com.agproduction.finanziere`) is a personal finance tracker for Android, published by AG Apps Production ("we", "us"). This policy explains what happens to your information when you use the app.
+Finanziere ("the app", package `com.agappsproduction.finanziere`) is a personal finance tracker for Android, published by AG Apps Production ("we", "us"). This policy explains what happens to your information when you use the app.
 
 ## Summary
 
