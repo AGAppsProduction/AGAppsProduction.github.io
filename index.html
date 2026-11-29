@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AG Apps Production</title>
-<meta name="description" content="Small, simple Android apps without ads or tracking. Home of Easy vocabulary: learn the 1000 most useful words in 7 languages.">
+<meta name="description" content="Small, simple Android apps without ads or tracking. Home of Easy vocabulary and Finanziere.">
 <link rel="canonical" href="https://agappsproduction.com/">
 <link rel="icon" type="image/png" href="/favicon.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -72,6 +72,7 @@ section{padding:80px 0}
 .ghost{color:var(--muted);font-size:15px}
 .feature-img{width:100%;height:auto;border-radius:var(--radius);box-shadow:0 24px 50px rgba(30,60,140,.22);display:block}
 
+section.alt{background:var(--card);border-top:1px solid var(--line)}
 .shots{margin-top:56px;display:flex;gap:18px;overflow-x:auto;padding:6px 4px 18px;scroll-snap-type:x mandatory;scrollbar-width:thin}
 .shots img{flex:none;width:220px;height:auto;aspect-ratio:9/16;border-radius:18px;scroll-snap-align:start;box-shadow:0 10px 26px rgba(30,60,140,.16);background:var(--blue-l)}
 
@@ -118,6 +119,7 @@ footer a{color:var(--muted)}
     <a class="brand" href="/"><span class="mark">AG</span>AG Apps Production</a>
     <nav>
       <a href="#easy-vocabulary">Easy vocabulary</a>
+      <a class="hide-sm" href="#finanziere">Finanziere</a>
       <a class="hide-sm" href="#apps">Apps</a>
       <a class="hide-sm" href="#contact">Contact</a>
     </nav>
@@ -178,6 +180,31 @@ footer a{color:var(--muted)}
   </div>
 </section>
 
+<section id="finanziere" class="alt">
+  <div class="wrap">
+    <div class="app">
+      <img class="feature-img" src="/assets/finanziere/feature.webp" width="1024" height="500" alt="Finanziere: a private personal finance tracker">
+      <div>
+        <div class="eyebrow">Coming soon</div>
+        <div class="app-head">
+          <img src="/assets/finanziere/icon.png" alt="Finanziere icon" width="72" height="72" style="box-shadow:0 6px 18px rgba(20,128,88,.3)">
+          <h2>Finanziere</h2>
+        </div>
+        <p class="lead">A simple, private money tracker. Accounts, budgets and reports, all stored on your phone.</p>
+        <ul class="feats">
+          <li><span class="dot">1</span><div><b>Every account and currency.</b> Track cash, cards and savings, with transfers and exchange rates.</div></li>
+          <li><span class="dot">2</span><div><b>Plan ahead.</b> Scheduled and recurring transactions, split payments and recurring budgets.</div></li>
+          <li><span class="dot">3</span><div><b>See where it goes.</b> Categories, filters and reports for any period.</div></li>
+          <li><span class="dot">4</span><div><b>Yours to keep.</b> Back up to your own Google Drive. No ads, no tracking, open source.</div></li>
+        </ul>
+        <div class="cta">
+          <span class="ghost">Free · Open source · <a href="/finanziere/privacy.html">Privacy policy</a> · <a href="https://github.com/AGAppsProduction/finanziere" rel="noopener">Source code</a></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="values">
   <div class="wrap">
     <div class="eyebrow">How we build</div>
@@ -196,6 +223,7 @@ footer a{color:var(--muted)}
     <h2>Apps and privacy policies</h2>
     <div class="list">
       <div class="card"><h3>Easy vocabulary</h3><p>Learn foreign-language words in short topic lessons.</p><p><a href="/easy-vocabulary/privacy.html">Privacy policy</a></p></div>
+      <div class="card"><h3>Finanziere</h3><p>A private personal finance tracker.</p><p><a href="/finanziere/privacy.html">Privacy policy</a></p></div>
       <div class="card"><h3>Car Performance Meter</h3><p>Measure your car's acceleration and performance.</p><p><a href="/car-performance-meter/privacy.html">Privacy policy</a></p></div>
       <div class="card"><h3>Workout Timer</h3><p>An interval timer for workouts.</p><p><a href="/workout-timer/privacy.html">Privacy policy</a></p></div>
     </div>
