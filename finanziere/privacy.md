@@ -26,7 +26,7 @@ If you ask the app to download exchange rates, it contacts the rate provider cho
 
 ## Backups and files on your device
 
-The app can create backup files on your device (automatically each day, if you turn that on) and import and export data in QIF and CSV format. These files are stored where you choose on your device. They are yours; you decide whether to share them with another app. Please keep them safe, because they contain your financial records.
+The app can create backup files (automatically each day, if you turn that on) and export data in QIF and CSV format. These files are stored in the app's own folder on your device, which other apps cannot read and which is deleted if you uninstall the app. You can send a backup to another app, such as email or a file manager, with "Send backup to..."; what happens to it then is up to you. Please keep backups safe, because they contain your financial records.
 
 ## Android device backup
 
@@ -36,8 +36,6 @@ If Android backup is turned on in your phone's settings, Android may include the
 
 - **Camera:** only when you choose to attach a picture to a transaction. The camera is not required to use the app.
 - **Internet:** exchange rates and Google Drive backup, as described above.
-- **Accounts (Get accounts):** to let you choose which Google account to use for Drive backup.
-- **Storage (read and write):** to create, import and export backup and data files.
 - **Boot completed, wake lock and vibrate:** so that reminders for scheduled transactions work after a restart, and for keypad feedback.
 - **Fingerprint:** to unlock the app with your fingerprint, if you turn it on. Fingerprints are handled by Android; the app only learns whether the unlock succeeded.
 
